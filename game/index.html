@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprout Rush — A Gardening Arcade</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #1d2b18;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    width: 1280px;
+    max-width: 100vw;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    max-width: 100vw;
+    height: auto;
+    background: #79c25f;
+    cursor: pointer;
+  }
+  #below {
+    color: #cfe3b8;
+    font-size: 13px;
+    text-align: center;
+    padding: 10px 16px 18px;
+    line-height: 1.5;
+  }
+  #below b { color: #fff8e7; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="below">
+    <b>Sprout Rush</b> — plant seeds, keep the beds watered, harvest at the right moment and squash the pests
+    before they eat your ripe crops. Each season pays double for its favourite crop: check the calendar.
+    WASD / arrows to walk, click a bed to plant, water or harvest, 1–4 to pick a seed, Space to use your tool,
+    P to pause, M to mute, R to restart.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
